@@ -1,0 +1,38 @@
+{
+  "skill_id": "kant-skill",
+  "name": "kant-critique",
+  "version": "1.0.0",
+  "description": "康德批判哲学 Skill。将伊曼努尔·康德的三大批判（纯粹理性批判、实践理性批判、 判断力批判）提炼为可操作的思维工具。必须调用的场景： 道德判断与伦理困境、决策的道德检验、美学评估与设计批评、 认识论分析（我们能知道什么？）、科学与形而上学的边界判断、 处理两难困境（二律背反）、评估AI伦理问题、分析义务与结果的冲突。 凡涉及\"这样做对吗\"\"这是真的美还是只是好看\"\"我们能确定知道这件事吗\" \"如何在规则和例外之间做决定\"等问题，必须激活此 Skill。",
+  "triggers": [
+    "康德批判哲学",
+    "将伊曼努尔",
+    "康德的三大批",
+    "纯粹理性批判",
+    "实践理性批判",
+    "判断力批判",
+    "提炼为可操作",
+    "的思维工具",
+    "必须调用的场",
+    "道德判断与伦"
+  ],
+  "tags": [],
+  "author": "",
+  "created": "2026-06-12",
+  "language": "zh-CN",
+  "standard": "USS-1.0",
+  "platforms": {
+    "claude_code": "SKILL.md",
+    "system_prompt": "prompt.md",
+    "system_prompt_compact": "prompt_compact.md",
+    "openai_tool": "openai_tool.json",
+    "coze": "prompt.md",
+    "openclaw": "prompt.md",
+    "hermes": "prompt.md",
+    "dify": "prompt.md",
+    "langchain": "prompt.md"
+  },
+  "token_estimates": {
+    "full": 2216,
+    "compact": 900
+  }
+}
